@@ -1,10 +1,12 @@
 # -*- coding: utf-8 -*-
 # Programme and faculty, transcribed from
-# "ESA Focus Meeting 2027 - Preliminary Program v7.docx" (preliminary, 2026-10-09).
+# "ESA Focus Meeting 2027 - Preliminary Program v7.docx" (preliminary, 2026-10-09),
+# updated from "Shoulder Section Focus Meeting 2027 - Preliminary Program v2.12.docx"
+# (2026-12-07): Session 11 free papers added to day one, day two renumbered and retimed.
 # Rows are (time range, duration, title, [talks], note, is_break). A talk may carry
 # its speaker in <i>...</i>. A range of "TBC" renders as a row without a time.
 
-DAY1 = ("1", "Friday, 10 September 2027", "08:00&ndash;16:45", [
+DAY1 = ("1", "Friday, 10 September 2027", "08:00&ndash;17:45", [
  ("08:00&ndash;09:00","60 min","Session 1 &middot; Anterosuperior tears: repairable massive tears",
   ["Open versus arthroscopic repair: which is the proper arthroscopic repair?",
    "&ldquo;Relive&rdquo;: How I repair it",
@@ -48,39 +50,44 @@ DAY1 = ("1", "Friday, 10 September 2027", "08:00&ndash;16:45", [
  ("16:15&ndash;16:45","30 min","Session 10 &middot; Keynote lecture",
   ["Beyond the Scalpel: Metabolic Health as a Surgical Variable <i>Speaker to be confirmed</i>"],
   "Format|A 20-minute presentation and 10 minutes of free discussion", False),
+ ("16:45&ndash;17:45","60 min","Session 11 &middot; Free papers", [],
+  "Format|Six studies, each a 7-minute presentation followed by 3 minutes of discussion", False),
 ])
 
-DAY2 = ("2", "Saturday, 11 September 2027", "08:30&ndash;15:30", [
- ("08:30&ndash;09:45","75 min","Session 11 &middot; When arthroscopy is no longer enough",
+DAY2 = ("2", "Saturday, 11 September 2027", "08:30&ndash;16:00", [
+ ("08:30&ndash;09:45","75 min","Session 12 &middot; When arthroscopy is no longer enough",
   ["Indications: patient profile (massive tears, retears, pseudoparalysis)",
    "Implant design and biomechanics: planning for function",
    "From preoperative planning to PSI: bringing the plan into the operating theatre",
    "Indications for augmenting with tendon transfers",
-   "Complications and management",
+   "Soft tissue management in prosthetic planning",
    "Discussion"],
-  "Format|10-minute presentations, each followed by 5 minutes of discussion", False),
- ("09:45&ndash;10:45","60 min","Session 12 &middot; Case-based discussion", [],
-  "Format|Four clinical cases, 15 minutes each", False),
- ("10:45&ndash;11:15","30 min","Coffee break and industry visit", [], "", True),
- ("11:15&ndash;12:30","75 min","Session 13 &middot; Arthroplasty",
+  "Format|10-minute presentations and 25 minutes of discussion", False),
+ ("09:45&ndash;10:15","30 min","Session 13 &middot; Case-based discussion", [],
+  "Format|Two clinical cases, each a 1&ndash;2-minute presentation followed by 15 minutes of discussion", False),
+ ("10:15&ndash;10:45","30 min","Coffee break and industry visit", [], "", True),
+ ("10:45&ndash;12:00","75 min","Session 14 &middot; Arthroplasty",
   ["How to improve rotations after reverse shoulder arthroplasty",
    "&ldquo;Relive&rdquo;: Subscapularis-sparing deltopectoral approach: technique, tips and tricks",
    "&ldquo;Relive&rdquo;: Anterosuperior approach: technique, tips and tricks",
    "&ldquo;Relive&rdquo;: Navigation-assisted reverse shoulder arthroplasty",
-   "&ldquo;Relive&rdquo;: Robotic-assisted reverse shoulder arthroplasty"],
-  "Format|10-minute presentations, each followed by 5 minutes of discussion", False),
- ("12:30&ndash;13:30","60 min","Lunch break and industry visit", [], "", True),
- ("13:30&ndash;14:00","30 min","Session 14 &middot; Case-based discussion", [],
-  "Format|Two clinical cases, 15 minutes each", False),
- ("14:00&ndash;14:30","30 min","Session 15 &middot; Rehabilitation", [],
-  "Format|Two talks, to be announced, followed by discussion", False),
- ("14:30&ndash;15:30","60 min","Session 16 &middot; Grand finale debate",
-  ["Superior capsular reconstruction <i>Teruhisa Mihata</i>",
-   "Lower trapezius transfer <i>Bassem Elhassan</i>",
-   "Functional (partial) repair <i>Emilio Calvo</i>",
-   "Reverse shoulder arthroplasty <i>Felix Savoie III</i>",
+   "&ldquo;Relive&rdquo;: Robotic-assisted reverse shoulder arthroplasty",
    "Discussion"],
-  "Moderators|Emmanouil Brilakis and Maristella Saccomanno &middot; What is the best treatment for the 60-year-old active patient with an irreparable posterosuperior rotator cuff tear? Invitations pending confirmation.", False),
+  "Format|10-minute presentations and 20 minutes of discussion", False),
+ ("12:00&ndash;13:00","60 min","Lunch break and industry visit", [], "", True),
+ ("13:00&ndash;13:30","30 min","Session 15 &middot; Case-based discussion", [],
+  "Format|Two clinical cases, 15 minutes each", False),
+ ("13:30&ndash;14:00","30 min","Session 16 &middot; Rehabilitation", [],
+  "Format|Two 10-minute talks, titles to be announced, and 10 minutes of discussion", False),
+ ("14:00&ndash;15:00","60 min","Session 17 &middot; Grand finale debate",
+  ["Superior capsular reconstruction <i>Teruhisa Mihata</i>",
+   "Tendon transfer <i>Bassem Elhassan</i>",
+   "Functional (partial) repair <i>Emilio Calvo</i>",
+   "Reverse shoulder arthroplasty <i>Samuel Antu&ntilde;a</i>",
+   "Discussion"],
+  "Moderators|Emmanouil Brilakis and Maristella Saccomanno &middot; What is the best treatment for the 60-year-old active patient with an irreparable posterosuperior rotator cuff tear? 10-minute presentations and 20 minutes of discussion. Invitations pending confirmation.", False),
+ ("15:00&ndash;16:00","60 min","Session 18 &middot; Free papers", [],
+  "Format|Six studies, each a 7-minute presentation followed by 3 minutes of discussion", False),
 ])
 
 # name, role or country ("" when ESSKA has not given one); order as the chairs sign the letter
