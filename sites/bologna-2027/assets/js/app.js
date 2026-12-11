@@ -43,6 +43,25 @@ document.querySelectorAll("[data-to]").forEach(el=>cio.observe(el));
    2027). With MEETING_START null the utility strip shows month and city instead. */
 const MEETING_START="2027-06-26T09:00:00+02:00";
 const EARLY_RATE="2027-03-31T23:59:59+02:00";   /* early rate: 1 December 2026 to 31 March 2027 (ESSKA, October 2026) */
+
+/* Registration opens Monday 14 December 2026 (Bologna time). Until then the Register
+   buttons ([data-reg]) open the Registration page; from then on they open the ESSKA
+   registration form, and wording carrying data-reg-open switches to its "open" text. */
+const REG_OPEN="2026-12-14T00:00:00+01:00";
+const REG_URL="https://www.esska.org/events/register.aspx?id=2102035";
+if(REG_OPEN && Date.now()>=new Date(REG_OPEN).getTime()){
+  document.querySelectorAll("[data-reg]").forEach(a=>{
+    a.removeAttribute("data-go"); a.href=REG_URL; a.target="_blank"; a.rel="noopener";
+  });
+  const cta=document.getElementById("regCta");
+  if(cta){
+    const a=document.createElement("a");
+    a.className="pill"; a.href=REG_URL; a.target="_blank"; a.rel="noopener";
+    a.innerHTML=cta.innerHTML; a.querySelector("span").textContent="Register on esska.org";
+    cta.replaceWith(a);
+  }
+  document.querySelectorAll("[data-reg-open]").forEach(e=>e.innerHTML=e.dataset.regOpen);
+}
 /* The early-rate deadline is the last moment of a day in the meeting's own time zone.
    Formatting that instant in the reader's time zone moved the date on by a day for
    anyone further east, so the label is built from the date part of EARLY_RATE and

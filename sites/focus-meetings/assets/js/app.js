@@ -21,3 +21,9 @@ document.querySelectorAll(".rv").forEach(el=>{el.classList.add("pre");io.observe
   addEventListener("load", set);
   addEventListener("resize", set, {passive:true});
 })();
+
+/* A card's "Registration opens ..." band turns into "Registration now open" on its date. */
+document.querySelectorAll(".reg-open[data-open-on]").forEach(b=>{
+  if(Date.now()<new Date(b.dataset.openOn).getTime()) return;
+  b.classList.remove("reg-soon"); b.querySelector("span").textContent="Registration now open";
+});

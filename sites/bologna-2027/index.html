@@ -42,12 +42,12 @@
       <li><a href="#" data-go="industry">Industry</a></li>
       <li><a href="#" data-go="contacts">Contacts</a></li>
       <li class="menu-foot">
-        <a class="pill pill-menu" href="#" data-go="registration"><span>Register now</span><span class="pill-i" aria-hidden="true"><svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg></span></a>
+        <a class="pill pill-menu" href="#" data-go="registration" data-reg><span>Register now</span><span class="pill-i" aria-hidden="true"><svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg></span></a>
         <p class="menu-early"><span class="er-until">to be confirmed</span></p>
       </li>
     </ul>
     <button class="nav-burger" id="navBurger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span class="nb-bars" aria-hidden="true"><i></i><i></i><i></i></span></button>
-    <div class="navreg nav-cta" id="navreg"><p class="nav-early"><small>Early rate</small><span class="er-until">to be confirmed</span></p><a class="nav-reg" href="#" data-go="registration"><span>Register</span><svg class="reg-arrow" viewBox="0 0 16 12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 6h13M9.5 1.5 14 6l-4.5 4.5"/></svg></a></div>
+    <div class="navreg nav-cta" id="navreg"><p class="nav-early"><small>Early rate</small><span class="er-until">to be confirmed</span></p><a class="nav-reg" href="#" data-go="registration" data-reg><span>Register</span><svg class="reg-arrow" viewBox="0 0 16 12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 6h13M9.5 1.5 14 6l-4.5 4.5"/></svg></a></div>
   </div>
 </nav>
 
@@ -83,7 +83,7 @@
         </div>
 
         <div class="hero-cta">
-          <a class="pill" href="#" data-go="registration"><span>Register now</span><span class="pill-i" aria-hidden="true"><svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg></span></a>
+          <a class="pill" href="#" data-go="registration" data-reg><span>Register now</span><span class="pill-i" aria-hidden="true"><svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg></span></a>
           <a class="tlink tlink-dl" href="#" data-go="programme"><svg class="dl-ic" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path class="dl-stem" d="M8 2.2v7.9"/><path class="dl-head" d="M2.9 9.3 8 14.3l5.1-5"/></svg><span>See the programme</span></a>
         </div>
       </div>
@@ -218,9 +218,9 @@
     <div class="scrim"></div>
     <div class="wrap">
       <div class="rv">
-        <p class="eyebrow">Registration opens in December 2026</p>
+        <p class="eyebrow" data-reg-open="Registration is open">Registration opens on 14 December 2026</p>
         <h2>Join us in <span class="lt">Bologna</span></h2>
-        <p>Return to performance after ACL reconstruction in football players, in Bologna on 26<i class="dash">&ndash;</i>27&nbsp;June&nbsp;2027. Registration opens in December&nbsp;2026.</p>
+        <p>Return to performance after ACL reconstruction in football players, in Bologna on 26<i class="dash">&ndash;</i>27&nbsp;June&nbsp;2027. <span data-reg-open="Registration is open.">Registration opens on 14&nbsp;December&nbsp;2026.</span></p>
       </div>
       <div class="count rv d1" id="erCount">
         <div><b id="cD">00</b><span>Days</span></div>
@@ -237,6 +237,8 @@
   </section>
 </main>
 
+<!-- Register buttons ([data-reg]) open the on-site Registration page until registration opens;
+     from REG_OPEN in app.js they open REG_URL, and [data-reg-open] wording switches to "open". -->
 <!-- ==================== PROGRAMME AND FACULTY ==================== -->
 <main id="programme" hidden>
   <header class="ph ph-programme">
@@ -500,7 +502,7 @@
     <div class="wrap">
       <p class="crumb">ESSKA Focus Meeting</p>
       <h1>Registration <span class="lt">and Fees</span></h1>
-      <p>Preliminary fees, in euro. Registration opens in December 2026.</p>
+      <p>Preliminary fees, in euro. <span data-reg-open="Registration is open.">Registration opens on 14 December 2026.</span></p>
     </div>
     <div class="wrap ph-meta"><span><b>26<i class="dash">&ndash;</i>27 June 2027</b></span><span>Isokinetic Campus</span><span>Bologna, Italy</span></div>
   </header>
@@ -540,13 +542,13 @@
           </tbody>
         </table>
       </div>
-      <p class="fee-foot">Fees are preliminary and may change. What the fee includes and the cancellation terms will be published here.</p>
+      <p class="fee-foot">Fees are preliminary and may change. Please read our Registration &amp; Participation <a href="assets/ESSKA-Sports-Medicine-Focus-Meeting-Bologna-2027-Registration-Terms-and-Conditions.pdf" target="_blank" rel="noopener">Terms &amp; Conditions</a> before completing your registration.</p>
       <div class="reg-next">
         <div class="reg-card reg-book rv">
           <p class="eyebrow">Book your place</p>
-          <h3>Registration opens in December 2026</h3>
-          <p>The link to register will appear here when registration opens.</p>
-          <span class="pill is-disabled" aria-disabled="true"><span>Opens December 2026</span><span class="pill-i" aria-hidden="true"><svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg></span></span>
+          <h3 data-reg-open="Registration is open">Registration opens on 14 December 2026</h3>
+          <p data-reg-open="Register on esska.org. The early rate applies until &lt;span class=&quot;nowrap&quot;&gt;31 March 2027&lt;/span&gt;.">The link to register will appear here on 14 December 2026.</p>
+          <span class="pill is-disabled" id="regCta" aria-disabled="true"><span>Opens 14 December 2026</span><span class="pill-i" aria-hidden="true"><svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg></span></span>
         </div>
         <div class="reg-card reg-stay rv d1">
           <p class="eyebrow">Accommodation</p>
@@ -678,9 +680,9 @@
 <div class="stick" id="stick">
   <div class="l"><b>Focus Meeting 2027</b><i class="stick-sep" aria-hidden="true"></i><span>26&ndash;27 June 2027 &middot; Bologna, Italy</span></div>
   <p class="stick-early"><small>Early rate</small><span class="er-until">to be confirmed</span></p>
-  <a class="stick-reg" href="#" data-go="registration"><span>Register</span><svg class="reg-arrow" viewBox="0 0 16 12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 6h13M9.5 1.5 14 6l-4.5 4.5"/></svg></a>
+  <a class="stick-reg" href="#" data-go="registration" data-reg><span>Register</span><svg class="reg-arrow" viewBox="0 0 16 12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 6h13M9.5 1.5 14 6l-4.5 4.5"/></svg></a>
 </div>
 
-<script src="assets/js/app.js?v=2026101340"></script>
+<script src="assets/js/app.js?v=2026121101"></script>
 </body>
 </html>
