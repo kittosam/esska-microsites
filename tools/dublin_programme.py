@@ -92,3 +92,6 @@ CHAIRS = [("Brian Devitt","Co-Chair &middot; Ireland"),("Martyn Snow","Co-Chair 
 FACULTY = [(n,"") for n in (AW, CS, NB, TW, MV, JR, EK)]
 # the same portraits as the welcome letter
 CHAIR_PHOTOS = {"Brian Devitt":"chair-devitt.jpg","Martyn Snow":"chair-snow.jpg","Sven Scheffler":"chair-scheffler.jpg"}
+# faculty portraits supplied by ESSKA (21 December 2026), cropped square
+FACULTY_PHOTOS = {AW:"fac-williams-2026.jpg", CS:"fac-stevenson-2026.jpg", NB:"fac-bouguennec-2026.jpg",
+                  TW:"fac-whitehead-2026.jpg", MV:"fac-vioreanu-2026.jpg", JR:"fac-robinson-2026.jpg", EK:"fac-king-2026.jpg"}

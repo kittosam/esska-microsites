@@ -176,7 +176,7 @@ FAC = f'''      <div class="head rv"><p class="eyebrow">Faculty</p><h2>Chairs <s
       </div>
       <h3 class="fac-h">Faculty</h3>
       <div class="fac-grid">
-{fac_grid(data.FACULTY)}
+{fac_grid(data.FACULTY, photos=data.FACULTY_PHOTOS)}
       </div>'''
 
 p=pathlib.Path("index.html"); s=p.read_text(encoding="utf-8")
